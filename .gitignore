@@ -1,0 +1,22 @@
+# Backend
+/smartKart_backend/target/
+/smartKart_backend/.mvn/
+!/smartKart_backend/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+/smartKart_frontend/node_modules/
+/smartKart_frontend/build/
+
+# IDE / Editors
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# General
+.env
+*.bak
+*.tmp
